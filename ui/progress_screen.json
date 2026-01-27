@@ -28,7 +28,7 @@
     "custom_progress_background": {
         "type": "image",
         "layer": -10,
-        "texture": "textures/ui/loading_screen_background",
+        "texture": "textures/ui/load_bg",
         "size": ["100%", "100%"],
         "fill": true
     },
@@ -60,7 +60,7 @@
             {
                 "progress_bar_background": {
                     "type": "image",
-                    "texture": "textures/ui/progress_bar_empty",
+                    "texture": "textures/ui/pb_empty",
                     "size": ["100%", "100%"],
                     "layer": 1
                 }

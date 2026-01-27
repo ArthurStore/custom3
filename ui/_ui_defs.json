@@ -5,6 +5,6 @@
         "ui/loading_screen.json",
         "ui/start_screen.json",
         "ui/progress_screen.json",
-        "ui/world_loading_progress_screen.json"
+        "ui/world_load.json"
     ]
 }

@@ -28,7 +28,7 @@
     "custom_world_loading_bg": {
         "type": "image",
         "layer": -10,
-        "texture": "textures/ui/loading_screen_background",
+        "texture": "textures/ui/load_bg",
         "size": ["100%", "100%"],
         "fill": true
     },
@@ -66,7 +66,7 @@
                         {
                             "bar_bg": {
                                 "type": "image",
-                                "texture": "textures/ui/progress_bar_empty",
+                                "texture": "textures/ui/pb_empty",
                                 "size": ["100%", "100%"],
                                 "color": [0.2, 0.2, 0.3, 1.0],
                                 "layer": 1

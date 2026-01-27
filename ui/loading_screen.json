@@ -36,7 +36,7 @@
     "custom_background": {
         "type": "image",
         "layer": -10,
-        "texture": "textures/ui/loading_screen_background",
+        "texture": "textures/ui/load_bg",
         "size": ["100%", "100%"],
         "fill": true
     },
