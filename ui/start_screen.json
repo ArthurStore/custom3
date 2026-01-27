@@ -1,0 +1,37 @@
+{
+    "namespace": "start",
+
+    // Override panorama background with custom image
+    "panorama_overlay_renderer": {
+        "type": "image",
+        "texture": "textures/ui/loading_screen_background",
+        "layer": -20,
+        "size": ["100%", "100%"],
+        "fill": true
+    },
+
+    // Hide default panorama
+    "panorama_renderer": {
+        "ignored": true
+    },
+
+    // Custom title override
+    "title_panel": {
+        "type": "panel",
+        "size": ["100%", "30%"],
+        "anchor_from": "top_middle",
+        "anchor_to": "top_middle",
+        "controls": [
+            {
+                "title_image": {
+                    "type": "image",
+                    "texture": "textures/ui/title",
+                    "size": [280, 140],
+                    "anchor_from": "center",
+                    "anchor_to": "center",
+                    "offset": [0, 50]
+                }
+            }
+        ]
+    }
+}

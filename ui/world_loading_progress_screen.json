@@ -1,0 +1,99 @@
+{
+    "namespace": "world_loading_progress",
+
+    // This is the actual screen that shows when joining a server
+    "world_loading_progress_screen@common.base_screen": {
+        "$screen_content": "world_loading_progress.world_loading_content"
+    },
+
+    "world_loading_content": {
+        "type": "panel",
+        "size": ["100%", "100%"],
+        "controls": [
+            {
+                "background@world_loading_progress.custom_world_loading_bg": {}
+            },
+            {
+                "logo@world_loading_progress.server_logo": {}
+            },
+            {
+                "progress@world_loading_progress.world_progress_section": {}
+            },
+            {
+                "status@world_loading_progress.status_text_section": {}
+            }
+        ]
+    },
+
+    "custom_world_loading_bg": {
+        "type": "image",
+        "layer": -10,
+        "texture": "textures/ui/loading_screen_background",
+        "size": ["100%", "100%"],
+        "fill": true
+    },
+
+    "server_logo": {
+        "type": "panel",
+        "size": [200, 200],
+        "anchor_from": "center",
+        "anchor_to": "center",
+        "offset": [0, -60],
+        "controls": [
+            {
+                "logo_image": {
+                    "type": "image",
+                    "texture": "textures/ui/title",
+                    "size": ["100%", "100%"]
+                }
+            }
+        ]
+    },
+
+    "world_progress_section": {
+        "type": "stack_panel",
+        "orientation": "vertical",
+        "size": [280, 40],
+        "anchor_from": "center",
+        "anchor_to": "center",
+        "offset": [0, 80],
+        "controls": [
+            {
+                "progress_bar_container": {
+                    "type": "panel",
+                    "size": ["100%", 8],
+                    "controls": [
+                        {
+                            "bar_bg": {
+                                "type": "image",
+                                "texture": "textures/ui/progress_bar_empty",
+                                "size": ["100%", "100%"],
+                                "color": [0.2, 0.2, 0.3, 1.0],
+                                "layer": 1
+                            }
+                        }
+                    ]
+                }
+            }
+        ]
+    },
+
+    "status_text_section": {
+        "type": "panel",
+        "size": ["100%", 30],
+        "anchor_from": "center",
+        "anchor_to": "center",
+        "offset": [0, 120],
+        "controls": [
+            {
+                "status_label": {
+                    "type": "label",
+                    "text": "#world_loading_progress_text",
+                    "color": [0.9, 0.9, 0.9, 1.0],
+                    "font_size": "normal",
+                    "layer": 10
+                }
+            }
+        ]
+    }
+}
