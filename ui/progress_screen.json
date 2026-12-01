@@ -1,0 +1,93 @@
+{
+    "namespace": "progress",
+
+    // Custom progress/loading screen background
+    "progress_screen@common.base_screen": {
+        "$screen_content": "progress.progress_screen_content"
+    },
+
+    "progress_screen_content": {
+        "type": "panel",
+        "size": ["100%", "100%"],
+        "controls": [
+            {
+                "background@progress.custom_progress_background": {}
+            },
+            {
+                "logo@progress.logo_panel": {}
+            },
+            {
+                "progress_panel@progress.loading_progress_panel": {}
+            },
+            {
+                "text_panel@progress.loading_text_panel": {}
+            }
+        ]
+    },
+
+    "custom_progress_background": {
+        "type": "image",
+        "layer": -10,
+        "texture": "textures/ui/load_bg",
+        "size": ["100%", "100%"],
+        "fill": true
+    },
+
+    "logo_panel": {
+        "type": "panel",
+        "size": [256, 256],
+        "anchor_from": "center",
+        "anchor_to": "center",
+        "offset": [0, -50],
+        "controls": [
+            {
+                "logo_image": {
+                    "type": "image",
+                    "texture": "textures/ui/title",
+                    "size": ["100%", "100%"]
+                }
+            }
+        ]
+    },
+
+    "loading_progress_panel": {
+        "type": "panel",
+        "size": [300, 10],
+        "anchor_from": "center",
+        "anchor_to": "center",
+        "offset": [0, 100],
+        "controls": [
+            {
+                "progress_bar_background": {
+                    "type": "image",
+                    "texture": "textures/ui/pb_empty",
+                    "size": ["100%", "100%"],
+                    "layer": 1
+                }
+            },
+            {
+                "progress_bar@common.progress_bar_loading": {
+                    "layer": 2
+                }
+            }
+        ]
+    },
+
+    "loading_text_panel": {
+        "type": "panel",
+        "size": ["100%", 30],
+        "anchor_from": "center",
+        "anchor_to": "center",
+        "offset": [0, 130],
+        "controls": [
+            {
+                "loading_text": {
+                    "type": "label",
+                    "text": "#progress_text",
+                    "color": [1.0, 1.0, 1.0, 1.0],
+                    "layer": 10
+                }
+            }
+        ]
+    }
+}

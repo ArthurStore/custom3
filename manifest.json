@@ -1,18 +1,18 @@
 {
     "format_version": 2,
     "header": {
-        "description": "pravinga513SMP Scoreboard by pravinga513",
-        "name": "pravinga513SMP Scoreboard",
-        "uuid": "236ae40c-e2a9-4476-8ad2-7a903f441fcf",
-        "version": [1, 0, 0],
-        "min_engine_version": [ 1, 16, 0 ]
+        "description": "pravinga513SMP Custom Loading Screen",
+        "name": "pravinga513SMP Pack",
+        "uuid": "28c220a8-6732-46a5-a7dc-1ac15c9707e6",
+        "version": [1, 2, 0],
+        "min_engine_version": [1, 16, 0]
     },
     "modules": [
         {
-            "description": "pravinga513SMP Scoreboard by pravinga513",
+            "description": "Custom loading screen and UI",
             "type": "resources",
-            "uuid": "1394347c-9ec8-4a2e-98a3-acd80610d814",
-            "version": [1, 0, 0]
+            "uuid": "183aa497-95f3-4a4f-b395-3726667d9446",
+            "version": [1, 2, 0]
         }
     ]
 }

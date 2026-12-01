@@ -1,0 +1,81 @@
+{
+    "namespace": "loading",
+
+    // Override vanilla loading screen background
+    "loading_screen@loading_screen_definitions.loading_screen": {
+        "modifications": [
+            {
+                "array_name": "controls",
+                "operation": "replace",
+                "where": {
+                    "control_name": "loading_screen_content"
+                },
+                "value": {
+                    "loading_screen_content@loading.custom_loading_content": {}
+                }
+            }
+        ]
+    },
+
+    "custom_loading_content": {
+        "type": "panel",
+        "size": ["100%", "100%"],
+        "controls": [
+            {
+                "background@loading.custom_background": {}
+            },
+            {
+                "server_logo@loading.server_logo_panel": {}
+            },
+            {
+                "loading_text@loading.loading_text_panel": {}
+            }
+        ]
+    },
+
+    "custom_background": {
+        "type": "image",
+        "layer": -10,
+        "texture": "textures/ui/load_bg",
+        "size": ["100%", "100%"],
+        "fill": true
+    },
+
+    "server_logo_panel": {
+        "type": "panel",
+        "size": ["100%", "50%"],
+        "anchor_from": "top_middle",
+        "anchor_to": "top_middle",
+        "controls": [
+            {
+                "logo_image": {
+                    "type": "image",
+                    "texture": "textures/ui/title",
+                    "size": [256, 256],
+                    "anchor_from": "center",
+                    "anchor_to": "center",
+                    "offset": [0, 30]
+                }
+            }
+        ]
+    },
+
+    "loading_text_panel": {
+        "type": "panel",
+        "size": ["100%", 50],
+        "anchor_from": "bottom_middle",
+        "anchor_to": "bottom_middle",
+        "offset": [0, -30],
+        "controls": [
+            {
+                "loading_label": {
+                    "type": "label",
+                    "text": "Loading...",
+                    "color": [1.0, 1.0, 1.0, 1.0],
+                    "font_size": "large",
+                    "layer": 10
+                }
+            }
+        ]
+    }
+}
